@@ -1,6 +1,6 @@
 # AGENTS.md - lmteavm
 
-lmteavm is a browser application skeleton combining TeaVM-compiled Java with annotation-dispatched LMCode entries and typed host functions (todos, SVG, canvas, WebGL demos). Small repo; this file is the whole guide, plus `README.md`.
+lmteavm is a browser application skeleton combining TeaVM-compiled Java with annotation-dispatched LMCode entries and typed host functions (todos, SVG, canvas, WebGL demos). Start with [durable-memory/index.md](durable-memory/index.md) for project context.
 
 ## Relationships
 

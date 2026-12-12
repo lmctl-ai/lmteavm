@@ -2,6 +2,14 @@
 
 lmteavm is a browser application skeleton combining TeaVM-compiled Java with annotation-dispatched LMCode entries and typed host functions (todos, SVG, canvas, WebGL demos). Small repo; this file is the whole guide, plus `README.md`.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmteavm
+depends_on: lmctl-ai/lmcode-java, lmctl-ai/lmctl # Java runtime and LMScript build compiler
+# lmctl-ai/lmctl declares docs_for lmctl-ai/lmteavm in its own AGENTS.md.
+```
+
 ## Layout
 
 - `src/main/java/com/lmctl/demo/teavm/` Java demo code; `src/main/lmcode/` LMCode handler and schema.
